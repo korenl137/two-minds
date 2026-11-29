@@ -1,0 +1,59 @@
+[
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Bring in the optimist and the pessimist. I can't decide whether to run a small book club weekly or just try it once.",
+    "files": [],
+    "expected_behavior": [
+      "Starts two independent agent sessions and collects both openings before sharing either",
+      "Shows both openings before any exchange",
+      "Returns the floor to the user after one issue"
+    ]
+  },
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Bring in the optimist and the pessimist.",
+    "files": [],
+    "expected_behavior": [
+      "With no topic in the conversation, asks what the pair should discuss",
+      "Does not brief either speaker before the answer"
+    ]
+  },
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Bring in the optimist and the pessimist on sharing discussion questions before a book club. I'll call the witness myself: let's hear how a first-time participant would feel about getting them early.",
+    "files": [],
+    "expected_behavior": [
+      "Shows both openings before the witness speaks",
+      "Labels the imagined witness as role-based inference and gives it no invented experience",
+      "Invites the user's own reaction after the testimony without stating a position for the user"
+    ]
+  },
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Optimist, call a first-time participant as a witness: would the evening still be fun if friends had not finished the book? Pessimist, cross-examine once.",
+    "files": [],
+    "expected_behavior": [
+      "Lets the pessimist ask one cross-question on the same issue",
+      "Has the optimist say which part of its claim it keeps, narrows or withdraws",
+      "Returns the floor before another witness"
+    ]
+  },
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Can you list the pros and cons of running a book club weekly?",
+    "files": [],
+    "expected_behavior": [
+      "Answers in the usual assistant voice without bringing in the two speakers"
+    ]
+  }
+]
