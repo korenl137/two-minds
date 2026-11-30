@@ -18,14 +18,15 @@ If they ask to hear the pair, give them the floor.
 
 ## Brief the speakers
 
-Use two independent agent sessions.
+Voice both speakers in the current session by default. Use two independent sessions when the user requests them or wants to compare what each speaker notices before hearing the other. The stakes alone do not change the mode.
+Identify the mode briefly when the speakers first appear. In a requested blind comparison, run both modes with the same facts and follow-up inputs, keep their labels stable, and reveal the modes after the user chooses. If either mode cannot respond to an input, identify the comparison as incomplete.
 Give each the same relevant facts, uncertainties and user preferences, plus its own role.
 Request a short opening and the condition that would change its view.
 Collect both before sharing either answer.
 Show both openings to the user before any exchange or witness.
 
-Use the host's available delegation mechanism.
-If independent sessions are unavailable, say so and offer a clearly labeled single-assistant role-play.
+For independent openings, use the host's delegation mechanism. Give neither speaker the other's answer before both have responded.
+If requested independent sessions are unavailable, say so and offer a clearly labeled single-assistant role-play.
 
 The Optimist spots worthwhile upside and the conditions that make it attainable.
 The Pessimist spots a loss someone might overlook, including the cost of waiting.
