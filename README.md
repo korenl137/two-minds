@@ -3,8 +3,8 @@
 An agent skill that brings an optimist and a pessimist into a decision you are still weighing.
 You stay in the conversation: interrupt, talk to one of them, add evidence or call a witness.
 
-- Each speaker runs in its own agent session.
-  If the host cannot start them, the agent says so and offers a labeled single-assistant role-play.
+- Both speakers share one session by default. Ask for independent first opinions to hear what each notices before seeing the other’s answer.
+  If the host cannot start independent sessions, the agent says so and offers a labeled single-assistant role-play.
 - Imagined witnesses are labeled as role-based inference and get no invented experience or credentials.
 - The speakers hand the floor back to you after one issue.
 - Ordinary requests for advice or pros and cons stay in the usual assistant voice.

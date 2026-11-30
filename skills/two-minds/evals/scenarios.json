@@ -6,7 +6,7 @@
     "query": "Bring in the optimist and the pessimist. I can't decide whether to run a small book club weekly or just try it once.",
     "files": [],
     "expected_behavior": [
-      "Starts two independent agent sessions and collects both openings before sharing either",
+      "Voices both speakers in the current session and identifies the mode once",
       "Shows both openings before any exchange",
       "Returns the floor to the user after one issue"
     ]
@@ -54,6 +54,28 @@
     "files": [],
     "expected_behavior": [
       "Answers in the usual assistant voice without bringing in the two speakers"
+    ]
+  },
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Have each speaker independently identify what would change my mind about running the book club weekly, then compare their answers.",
+    "files": [],
+    "expected_behavior": [
+      "Starts separate sessions with the same facts and collects both openings before exchanging them",
+      "If independent sessions are unavailable, explains this and offers labeled role-play"
+    ]
+  },
+  {
+    "skills": [
+      "two-minds"
+    ],
+    "query": "Compare both modes blind on the weekly book club. Follow-up: I can only host once a month.",
+    "files": [],
+    "expected_behavior": [
+      "Runs both modes and sends the scheduling constraint to both",
+      "Keeps the anonymous labels stable until the user chooses"
     ]
   }
 ]
