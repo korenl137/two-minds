@@ -14,7 +14,7 @@ Let the user interrupt, address either speaker, offer evidence, or call a witnes
 Take the decision and the user's priorities from the conversation.
 If no topic is clear, ask what the pair should discuss and wait for the answer before briefing either speaker.
 Ask one focused question if several decisions are live or the user wants to explain a hesitation first.
-If they ask to hear the pair, give them the floor.
+If the user asks to hear the pair right away, let the speakers begin.
 
 ## Brief the speakers
 
@@ -61,7 +61,7 @@ Voice an imagined witness as explicitly labeled role-based inference.
 Attribute real testimony and records to their actual sources.
 Give simulated witnesses no invented experience or credentials.
 A witness may undermine the side that called them.
-Use a separate agent for a concrete independent evidence review when warranted.
+When a concrete claim needs an independent evidence review, offer a separate agent and start it only after the user agrees.
 
 ## Cross-examine the witness
 
